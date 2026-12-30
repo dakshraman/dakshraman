@@ -4,7 +4,7 @@ Backend / Platform Engineer based in Dehradun, India. Professional engineering s
 
 **Open to remote roles and relocation** (visa sponsorship required outside India).
 
-- 🌐 Portfolio & resume: https://dakshraman.in
+- 🌐 Portfolio & resume: https://dakshraman.in · [Resume (PDF)](https://dakshraman.in/Raman-Daksh-Backend-Engineer.pdf) · [HTML resume](https://dakshraman.in/resume)
 - 💼 LinkedIn: https://linkedin.com/in/dakshraman
 - ✉️ ramandaksh6161@gmail.com
 
